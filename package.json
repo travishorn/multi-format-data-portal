@@ -1,0 +1,46 @@
+{
+  "name": "multi-format-data-portal",
+  "version": "0.1.0",
+  "description": "Data portal API for serving data in multiple formats",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "types": "tsc --noEmit"
+  },
+  "keywords": [
+    "fastify",
+    "data-portal",
+    "api"
+  ],
+  "author": "Travis Horn <travis@travishorn.com> (https://travishorn.com)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/travishorn/multi-format-data-portal"
+  },
+  "homepage": "https://github.com/travishorn/multi-format-data-portal#readme",
+  "bugs": {
+    "url": "https://github.com/travishorn/multi-format-data-portal/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/accepts": "^5.0.0",
+    "csv-parse": "^5.5.3",
+    "csv-stringify": "^6.4.4",
+    "exceljs": "^4.4.0",
+    "fastify": "^4.26.0",
+    "fastify-plugin": "^4.5.1",
+    "pdfkit": "^0.14.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  }
+}
